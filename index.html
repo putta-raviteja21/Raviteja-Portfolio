@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Putta Raviteja Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2 class="logo">Portfolio</h2>
+
+        <ul>
+
+            <li>
+                <a href="#" onclick="showSection('home')">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showSection('about')">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showSection('skills')">
+                    Skills
+                </a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showSection('projects')">
+                    Projects
+                </a>
+            </li>
+
+            <li>
+                <a href="#" onclick="showSection('contact')">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- HOME -->
+    <section id="home" class="home page-section active">
+
+        <div class="home-content">
+
+            <h1>Hello</h1>
+
+            <h1>I'm Putta Raviteja</h1>
+
+            <h3>
+                <marquee behavior="scroll"
+                         direction="left"
+                         scrollamount="5">
+
+                    Web Developer / App Developer
+
+                </marquee>
+            </h3>
+
+            <p>
+                Passionate about creating dynamic and responsive web applications
+                using modern technologies. Eager to contribute my skills and
+                grow as a developer.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about page-section">
+
+        <h2>About Me</h2>
+
+        <p>
+            Enthusiastic web development fresher with a strong foundation
+            in HTML, CSS, JavaScript, and Python, seeking an opportunity
+            to build responsive and user-friendly web applications.
+        </p>
+
+    </section>
+
+    <!-- SKILLS -->
+     <!-- SKILLS -->
+<section id="skills" class="skills page-section">
+
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+        <!-- Skill Cards -->
+        <div class="skills-text">
+
+            <div class="card">HTML</div>
+
+            <div class="card">CSS</div>
+
+            <div class="card">JavaScript</div>
+
+            <div class="card">Python</div>
+
+            <div class="card">SQL</div>
+
+        </div>
+
+        <!-- Skills Image -->
+        <div class="skills-image">
+
+            <img src="./images/skills.jpg" alt="Skills Image">
+
+        </div>
+
+    </div>
+
+</section>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects page-section">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>Weather App</h3>
+
+                <a href="https://indianweather1.netlify.app/"
+                   target="_blank">
+
+                    Live Demo
+
+                </a>
+
+                <p>
+                    Built a responsive weather web application using
+                    HTML, CSS, and JavaScript with real-time weather API.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact page-section">
+
+        <h2>Contact Me</h2>
+
+        <p>Email: puttaraviteja21@gmail.com</p>
+
+        <p>Phone: 6304048207</p>
+
+        <a href="https://drive.google.com/file/d/1XKg1ebP6JrVHGI2rYZIwOoU0SK8jlKoO/view?usp=drivesdk"
+           target="_blank"
+           class="resume-btn">
+
+            Resume
+
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Putta Raviteja</p>
+
+        <div class="social-icons">
+
+            <!-- GitHub -->
+            <a href="https://github.com/putta-raviteja21"
+               target="_blank">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
+                     alt="GitHub">
+
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/raviteja-putta-11950a210"
+               target="_blank">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+                     alt="LinkedIn">
+
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/mystery_teja_2020"
+               target="_blank">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                     alt="Instagram">
+
+            </a>
+
+            <!-- Twitter -->
+            <a href="https://x.com/mysteryRavi21"
+               target="_blank">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+                     alt="Twitter">
+
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        function showSection(sectionId){
+
+            // Select all sections
+            const sections =
+            document.querySelectorAll('.page-section');
+
+            // Hide all sections
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Show selected section
+            document.getElementById(sectionId)
+            .classList.add('active');
+        }
+
+    </script>
+
+</body>
+</html>
