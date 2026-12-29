@@ -1,6 +1,6 @@
-# 🌟 Venkata Bhavana Portfolio
+# 🌟 Putta Raviteja Portfolio
 
-A personal portfolio website built using **HTML and CSS** to showcase my education, skills, projects, internship experience, certifications, and contact information.
+A personal portfolio website built using **HTML and CSS** to showcase my education, skills, projects, professional experience, certifications, and contact information.
 
 ## 🚀 Features
 
@@ -10,7 +10,7 @@ A personal portfolio website built using **HTML and CSS** to showcase my educati
 * About Me Section
 * Education Details
 * Technical Skills
-* Internship Experience
+* Professional Experience
 * Projects Showcase
 * Certifications
 * Contact Information
@@ -24,70 +24,66 @@ A personal portfolio website built using **HTML and CSS** to showcase my educati
 
 ## 📚 Education
 
-**B.Tech - Computer Science Engineering**
-Sri Venkateswara College of Engineering
-CGPA: 9.72/10
+**B.Tech in Data Science**
+CBIT (Autonomous), Proddatur
+CGPA: 7.76
+
+**Diploma in Mechanical Engineering**
+Sri Vidyanikethan Engineering College, Tirupati
+73.09%
+
+**Secondary School Certificate (SSC)**
+Sri Chaitanya English Medium High School, Vempalli
+100%
 
 ## 💻 Skills
 
-* Java
-* Spring Boot
-* React.js
-* HTML
-* CSS
-* JavaScript
-* MySQL
 * Python
-* Artificial Intelligence & Machine Learning
+* SQL
+* MySQL
+* RAG
+* Git and GitHub
+* VS Code
 
 ## 📂 Projects
 
-### Smart Medication Tracking System
+### Multi-Document Company Knowledge Assistant
 
-Developed a healthcare application that automates medicine reminders, prescription management, and medication tracking.
+Built a Streamlit application for uploading and querying multiple PDF documents. Uses PyMuPDF, all-MiniLM-L6-v2 embeddings, ChromaDB semantic retrieval, and Qwen3:4B through Ollama. Includes PDF/page citations, SHA-256 duplicate detection, and persistent chat history.
 
-### Rice Type Detection System
+### Patient Symptom Log OCR & Data Structuring Tool
 
-Machine Learning project using CNN, OpenCV, TensorFlow, and Flask for rice classification.
+Proposed a Python solution using AWS Textract or Tesseract OCR, Claude Sonnet, and React to extract and structure text from synthetic scanned or handwritten patient symptom log forms.
 
 ## 🎓 Certifications
 
-* AWS Cloud Practitioner
-* Oracle GenAI Professional
-* Salesforce AI Associate
-* NPTEL Python Programming Using Data Structures
-* Wipro Talent Next Program
-* Power BI Certification
+* Python Fundamentals for Beginners | Great Learning Academy
+* AWS Cloud Foundations | AWS Academy
+* SQL | Great Learning Academy
 
-## 💼 Internship
+## 💼 Professional Experience
 
-### AI & Machine Learning Intern
+### Frontend Developer Intern
 
-**The SmartBridge (Supported by Google Developers)**
+**Zapprex Technologies | 26 Nov 2026 - Present**
 
-* Rice Type Detection System using CNN
-* TensorFlow & OpenCV
-* Flask Deployment
-* Image Classification using MobileNet
+* Built dashboard and IVR Flow Builder modules using React.js.
+* Developed a visual call-routing workflow editor using React Flow (@xyflow/react).
+* Implemented drag-and-drop nodes, node connections, zoom controls, and configuration panels.
+* Applied modular frontend architecture and used Git/GitHub for version control and pull requests.
 
 ## 📞 Contact
 
-📧 Email: [bhavanamukkamalla@gmail.com](mailto:bhavanamukkamalla@gmail.com)
+📧 Email: [puttaraviteja21@gmail.com](mailto:puttaraviteja21@gmail.com)
 
-📱 Phone: 6300674105
+📱 Phone: +91 8500198929
 
-📍 Location: Tirupati, Andhra Pradesh
+📍 Location: Hyderabad, India
 
-💻 GitHub: https://github.com/Bhavana137
+**Languages:** English, Telugu
 
-🔗 LinkedIn: https://linkedin.com/in/mukkamallavenkata-bhavana
-
-## 🌐 Live Portfolio
-
-After enabling GitHub Pages:
-
-https://Bhavana137.github.io/portfolio/
+**Strengths:** Communication, Adaptability, Time Management
 
 ---
 
-© 2026 Venkata Bhavana | Portfolio Website
+© 2026 Putta Raviteja | Portfolio Website

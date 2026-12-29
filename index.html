@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bhavana Portfolio</title>
+<title>Raviteja Portfolio</title>
 
 <style>
 
@@ -129,17 +129,14 @@ nav a:hover{
     animation:floatImage 4s ease-in-out infinite;
 }
 
-/* Image */
+/* Profile photo */
 
-.image-frame img{
-
+.profile-photo{
     width:100%;
     height:100%;
-
     object-fit:cover;
-
+    object-position:center 20%;
     border-radius:50%;
-
     border:6px solid #1c2341;
 }
 
@@ -268,6 +265,15 @@ section{
     font-size:18px;
 }
 
+.contact a{
+    color:#4facfe;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
 /* Footer */
 
 footer{
@@ -324,14 +330,13 @@ nav{
 
 <h3>Hello, I'm</h3>
 
-<h1>Venkata <span>Bhavana</span></h1>
+<h1>Putta <span>Raviteja</span></h1>
 
-<h3>Software Developer</h3>
+<h3>Entry-Level Software Developer</h3>
 
 <p>
-Motivated Computer Science Graduate with strong
-fundamentals in Java, Spring Boot, React.js,
-HTML, CSS, MySQL and AI/ML technologies.
+Entry-level Software Developer with hands-on experience building
+frontend applications using React.js, HTML, and CSS.
 </p>
 
 <a href="#contact" class="btn">Contact Me</a>
@@ -341,9 +346,7 @@ HTML, CSS, MySQL and AI/ML technologies.
 <div class="home-img">
 
     <div class="image-frame">
-
-        <img src="bhavana.jpg" alt="Venkata Bhavana">
-
+        <img class="profile-photo" src="raviteja-profile.jpeg" alt="Putta Raviteja">
     </div>
 
 </div>
@@ -357,11 +360,12 @@ HTML, CSS, MySQL and AI/ML technologies.
 <h2 class="heading">About <span>Me</span></h2>
 
 <p>
-Motivated Computer Science Engineering graduate from
-Sri Venkateswara College of Engineering with CGPA 9.72.
-Strong knowledge in Java, Spring Boot, React.js,
-MySQL and Artificial Intelligence technologies.
-Passionate about software development and problem solving.
+Entry-level Software Developer with hands-on experience building
+frontend applications using React.js, HTML, and CSS. Currently a
+Frontend Developer Intern at Zapprex Technologies, developing
+dashboard and IVR Flow Builder modules for an AI-powered voice
+platform. Also built a Python-based retrieval-augmented generation
+(RAG) application using Streamlit, ChromaDB, and Ollama.
 </p>
 
 </section>
@@ -375,17 +379,24 @@ Passionate about software development and problem solving.
 <div class="education-container">
 
 <div class="edu-box">
-<h3>B.Tech - CSE</h3>
-<p>Sri Venkateswara College of Engineering</p>
-<p>CGPA : 9.72/10</p>
-<p>2022 - 2026</p>
+<h3>B.Tech in Data Science</h3>
+<p>CBIT (Autonomous), Proddatur</p>
+<p>CGPA : 7.76</p>
+<p>2023 - 2026</p>
 </div>
 
 <div class="edu-box">
-<h3>Intermediate MPC</h3>
-<p>Narayana Junior College</p>
-<p>97.6%</p>
-<p>2020 - 2022</p>
+<h3>Diploma in Mechanical Engineering</h3>
+<p>Sri Vidyanikethan Engineering College, Tirupati</p>
+<p>73.09%</p>
+<p>2020 - 2023</p>
+</div>
+
+<div class="edu-box">
+<h3>Secondary School Certificate (SSC)</h3>
+<p>Sri Chaitanya English Medium High School, Vempalli</p>
+<p>100%</p>
+<p>2019 - 2020</p>
 </div>
 
 </div>
@@ -400,15 +411,15 @@ Passionate about software development and problem solving.
 
 <div class="skills-container">
 
-<div class="skill-box">Java</div>
-<div class="skill-box">Spring Boot</div>
+<div class="skill-box">Python</div>
+<div class="skill-box">SQL</div>
 <div class="skill-box">React.js</div>
 <div class="skill-box">HTML</div>
 <div class="skill-box">CSS</div>
-<div class="skill-box">JavaScript</div>
 <div class="skill-box">MySQL</div>
-<div class="skill-box">Python</div>
-<div class="skill-box">AI & ML</div>
+<div class="skill-box">RAG</div>
+<div class="skill-box">Git & GitHub</div>
+<div class="skill-box">VS Code</div>
 
 </div>
 
@@ -418,21 +429,21 @@ Passionate about software development and problem solving.
 
 <section>
 
-<h2 class="heading">My <span>Internship</span></h2>
+<h2 class="heading">My <span>Experience</span></h2>
 
 <div class="internship-box">
 
-<h3>AI & Machine Learning Intern</h3>
+<h3>Frontend Developer Intern</h3>
 
 <p>
-The SmartBridge (Supported by Google Developers)
+Zapprex Technologies | 26 Nov 2026 - Present
 </p>
 
 <ul>
-<li>Rice Type Detection System using CNN</li>
-<li>TensorFlow & OpenCV</li>
-<li>Flask Deployment</li>
-<li>Image Classification using MobileNet</li>
+<li>Built dashboard and IVR Flow Builder modules using React.js.</li>
+<li>Developed a visual call-routing workflow editor using React Flow (@xyflow/react).</li>
+<li>Implemented drag-and-drop nodes, node connections, zoom controls, and configuration panels.</li>
+<li>Applied modular frontend architecture and used Git/GitHub for version control and pull requests.</li>
 </ul>
 
 </div>
@@ -449,23 +460,28 @@ The SmartBridge (Supported by Google Developers)
 
 <div class="project-box">
 
-<h3>Smart Medication Tracking System</h3>
+<h3>Multi-Document Company Knowledge Assistant</h3>
 
 <p>
-Developed a healthcare application that automates
-medicine reminders, prescription management and
-medication tracking.
+Python, RAG, Streamlit, ChromaDB, Ollama. Built an application for
+uploading and querying multiple PDF documents. PDF processing uses
+PyMuPDF, embeddings use all-MiniLM-L6-v2, and semantic retrieval is
+implemented in ChromaDB. Integrated Qwen3:4B via Ollama for grounded
+answers with PDF/page citations, SHA-256 duplicate detection, and
+persistent chat history.
 </p>
 
 </div>
 
 <div class="project-box">
 
-<h3>Rice Type Detection System</h3>
+<h3>Patient Symptom Log OCR &amp; Data Structuring Tool</h3>
 
 <p>
-Machine Learning project using CNN, OpenCV,
-TensorFlow and Flask for rice classification.
+Proposed stack: Python, AWS Textract or Tesseract OCR, Claude Sonnet,
+and React. Planned workflow: extract text from synthetic scanned or
+handwritten patient symptom log forms, normalize fields using Claude
+Sonnet, and present structured results in a React interface.
 </p>
 
 </div>
@@ -482,17 +498,11 @@ TensorFlow and Flask for rice classification.
 
 <ul class="cert-list">
 
-<li>AWS Cloud Practitioner</li>
+<li>Python Fundamentals  | Great Learning Academy</li>
 
-<li>Oracle GenAI Professional</li>
+<li>AWS Cloud Foundations | AWS Academy</li>
 
-<li>Salesforce AI Associate</li>
-
-<li>NPTEL Python Programming Using Data Structures</li>
-
-<li>Wipro Talent Next Program</li>
-
-<li>Power BI Certification</li>
+<li>SQL | Great Learning Academy</li>
 
 </ul>
 
@@ -506,22 +516,26 @@ TensorFlow and Flask for rice classification.
 
 <div class="contact">
 
-<p>📧 bhavanamukkamalla@gmail.com</p>
+<p>📧 puttaraviteja21@gmail.com</p>
 
-<p>📱 6300674105</p>
+<p>📱 +91 8500198929 , +91 6304048207</p>
 
-<p>📍 Tirupati, Andhra Pradesh</p>
+<p>📍 Hyderabad, India</p>
 
-<p>💻 GitHub: github.com/Bhavana137</p>
+<p>💻 <a href="https://github.com/putta-raviteja21" target="_blank" rel="noopener noreferrer">GitHub</a></p>
 
-<p>🔗 LinkedIn: linkedin.com/in/mukkamallavenkata-bhavana</p>
+<p>🔗 <a href="https://www.linkedin.com/in/ravitejaputta/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+
+<p>Languages: English, Telugu</p>
+
+<p>Strengths: Communication, Adaptability, Time Management</p>
 
 </div>
 
 </section>
 
 <footer>
-<p>© 2026 Venkata Bhavana | Portfolio Website</p>
+<p>© 2026 Putta Raviteja | Portfolio Website</p>
 </footer>
 
 </body>
