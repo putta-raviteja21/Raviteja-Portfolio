@@ -76,7 +76,7 @@ Proposed a Python solution using AWS Textract or Tesseract OCR, Claude Sonnet, a
 
 📧 Email: [puttaraviteja21@gmail.com](mailto:puttaraviteja21@gmail.com)
 
-📱 Phone: +91 8500198929
+📱 Phone: +91 8500198929 ,6304048207
 
 📍 Location: Hyderabad, India
 
